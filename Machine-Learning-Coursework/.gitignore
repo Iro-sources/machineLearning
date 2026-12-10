@@ -15,4 +15,16 @@ __pycache__/
 
 # Environment variables
 .env
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Generated model weights
+*.h5
+*.keras
+
+# Hyperparameter tuning artifacts
+1d_cnn_tuning/
+rnn_tuning/
+
 
